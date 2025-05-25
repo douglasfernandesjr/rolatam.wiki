@@ -14,14 +14,20 @@
 | [Equipamentos Ninja](https://browiki.org/wiki/Equipamentos_Ninja) | Nv. 1 ~ 100 | Equipamento Exclusivos para Ninja |
 | [Instância Caverna do Polvo](https://browiki.org/wiki/Caverna_do_Polvo) | Nv. 1 ~ 100 | Chance de Dropar uma [Caixa das Melhores Armas](https://www.divine-pride.net/database/item/12623/caixa-das-melhores-armas) |
 | [Itens Biológicos](https://browiki.org/wiki/Lighthalzen) | Nv. 100 ~ 110| Fabricação de armas com drops de dungeons e instâncias de  Lighthalzen|
+| [Diamantes da Kachua](https://browiki.org/wiki/Diamantes_da_Kachua) | Nv. 1+| Troca equipamentos aleatórios por 1 Diamante de 3 Quilates |
 
 
 ### Adagas
 | Item      | Link | Extra Info|
 | ----------- | ----------- | ----------- |
-|![Afago](http://static.divine-pride.net/images/items/item/13067.png) 1x Afago     | [Quest](https://browiki.org/wiki/Arma_Tradicional) | Converte Dano em HP |
-|![Sashimi](http://static.divine-pride.net/images/items/item/1144.png) 1x Sashimi     | [Quest](https://browiki.org/wiki/Mestre_do_Sushi) | Elemento Vento e Drop de Item |
-| ...   | ... | ... |
+|![Afago](http://static.divine-pride.net/images/items/item/13067.png) 1x Afago | [Quest](https://browiki.org/wiki/Arma_Tradicional) | Converte Dano em HP |
+|![Sashimi](http://static.divine-pride.net/images/items/item/1144.png) 1x Sashimi | [Quest](https://browiki.org/wiki/Mestre_do_Sushi) | Elemento Vento e Drop de Item |
+|![Adaga Sinistra](http://static.divine-pride.net/images/items/item/1237.png) 1x Adaga Sinistra | [Quest](https://browiki.org/wiki/Lenda_de_Comodo) | Ao final as outras armas podem ser obtidas também |
+### Espadas
+| Item      | Link | Extra Info|
+| ----------- | ----------- | ----------- |
+|![Mysteltain](http://static.divine-pride.net/images/items/item/1138.png) 1x Mysteltain | [Quest](https://browiki.org/wiki/Lenda_de_Comodo) | Ao final as outras armas podem ser obtidas também |
+|![Executora](http://static.divine-pride.net/images/items/item/1169.png) 1x Executora | [Quest](https://browiki.org/wiki/Lenda_de_Comodo) | Ao final as outras armas podem ser obtidas também|
 
 ### Equipamento para Cabeça
 | Item      | Link | Extra Info |
