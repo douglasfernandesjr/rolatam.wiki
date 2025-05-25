@@ -1,6 +1,41 @@
 # Quests para criar equipamentos
 
+Link importante [RO LATAM Update RoadMap](https://www.gnjoylatam.com/pt/2025serviceroadmap)
+
+
 ## Vários
+
+| Quest      | Nível | Extra Info|
+| ----------- | ----------- | ----------- |
+| [Equipamentos do Éden](https://browiki.org/wiki/Equipamentos_do_%C3%89den) | Nv. 1 ~ 160 | Equipamentos Padrões do Edén |
+| [Encantamentos de Mora](https://browiki.org/wiki/Encantamentos_de_Mora) | Nv. 100 ~ 130 | Cavaleiros Rúnicos, Sentinelas, Sicários, Arcanos e Arcebispos |
+| [Equipamentos Ninja](https://browiki.org/wiki/Equipamentos_Ninja) | Nv. 1 ~ 100 | Equipamento Exclusivos para Ninja |
+
+### 14.3 - A Batalha Final - Junho 2025
+### 15 - Fantasmagórica - Agosto 2025
+
+| Quest      | Nível | Extra Info|
+| ----------- | ----------- | ----------- |
+| [Operação Sucata](https://arquivo.browiki.org/wiki/Opera%C3%A7%C3%A3o_Sucata) | Nv. 100 | Libera os equipamentos E.X.C. / Excelion |
+
+### 16.1 Banquete Real - Outubro 2025
+
+| Quest      | Nível | Extra Info|
+| ----------- | ----------- | ----------- |
+| [Equipamento de Honra](https://browiki.org/wiki/Equipamentos_de_Honra) | Nv. 100 | Equipamnento de nível 100 |
+
+### 16.2 Terra Gloria - Novembro 2025
+
+| Quest      | Nível | Extra Info|
+| ----------- | ----------- | ----------- |
+| [Equipamento de Honra](https://browiki.org/wiki/Equipamentos_de_Honra) | Nv. 100 ~ 125 | Adiciona novas equipamentos |
+
+### 17.1 Ilusión - Janeiro 2025
+
+| Quest      | Nível | Extra Info|
+| ----------- | ----------- | ----------- |
+| [Equipamento de Honra](https://browiki.org/wiki/Equipamentos_de_Honra) | Nv. 100 ~ 150 | Adiciona novas equipamentos |
+| [Equipamentos Ilusión](https://browiki.org/wiki/Equipamentos_Ilusi%C3%B3n) | Nv. 130 | Equipamentos e Armas|
 
 ## Armas
 
