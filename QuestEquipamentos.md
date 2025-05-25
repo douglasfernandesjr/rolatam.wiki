@@ -31,25 +31,49 @@ Link importante [RO LATAM Update RoadMap](https://www.gnjoylatam.com/pt/2025serv
 
 ## 14.3 - A Batalha Final - Junho 2025
 
-### 15 - Fantasmagórica - Agosto 2025
+### Vários
+
+| Quest      | Nível | Extra Info|
+| ----------- | ----------- | ----------- |
+| [Itens das Cinzas / Instância Palácio das Magos](https://arquivo.browiki.org/wiki/Pal%C3%A1cio_das_M%C3%A1goas) | Nv. 120 | Itens que convertem dano em HP e SP |
+| [Instância Torneio da Magia](https://arquivo.browiki.org/wiki/Torneio_de_Magia) | Nv. 90 ~ 99 | Escudo, Acessório, Livro e Armadura |
+| [Instância Torre do Demônio](https://arquivo.browiki.org/wiki/Torre_do_Dem%C3%B4nio) | Nv. 100| Arma com bonus contra demônios e mortos vivos |
+| [Instância Sonho Sombrio](https://arquivo.browiki.org/wiki/Sonho_Sombrio) | Nv. 100| Equipamento Voltados para Trovadores e Musas|
+| [Instância Ilha Bios](https://arquivo.browiki.org/wiki/Ilha_Bios) | Nv. 160| Anel do Herói e outros equipamentos|
+| [Instância Caverna de Mors](https://arquivo.browiki.org/wiki/Caverna_de_Mors) | Nv. 160| Anel do Herói e outros equipamentos|
+| [Instância Caverna de Mors](https://arquivo.browiki.org/wiki/Templo_do_Dem%C3%B4nio_Rei) | Nv. 160| Encantamentos que pode ser colocados no lugar de cartas|
+
+### Botas
+
+| Item      | Quest | Extra Info|
+| ----------- | ----------- | ----------- |
+|![Botas Temporais](http://static.divine-pride.net/images/items/item/2499.png) Botas Temporais    | [Quest](https://arquivo.browiki.org/wiki/Glast_Heim#Itens_Temporais) | Criação de Itens do conteúdo das instâncias [Maldição de Glast Heim](https://arquivo.browiki.org/wiki/Maldi%C3%A7%C3%A3o_de_Glast_Heim) e [Glast Heim Sombria](https://arquivo.browiki.org/wiki/Glast_Heim_Sombria) |
+
+### Capa
+
+| Item      | Quest | Extra Info|
+| ----------- | ----------- | ----------- |
+|![Pele da Rainha Verme](http://static.divine-pride.net/images/items/item/20717.png) Pele da Rainha Verme   | [Quest](https://arquivo.browiki.org/wiki/Covil_de_Vermes) |Baús deixados pelos vermes derrubam Pele da Rainha Verme com encantos e refinos aleatórios |
+
+## 15 - Fantasmagórica - Agosto 2025
 
 | Quest      | Nível | Extra Info|
 | ----------- | ----------- | ----------- |
 | [Operação Sucata](https://arquivo.browiki.org/wiki/Opera%C3%A7%C3%A3o_Sucata) | Nv. 100 | Libera os equipamentos E.X.C. / Excelion |
 
-### 16.1 Banquete Real - Outubro 2025
+## 16.1 Banquete Real - Outubro 2025
 
 | Quest      | Nível | Extra Info|
 | ----------- | ----------- | ----------- |
 | [Equipamento de Honra](https://browiki.org/wiki/Equipamentos_de_Honra) | Nv. 100 | Sets completos para todas as classes |
 
-### 16.2 Terra Gloria - Novembro 2025
+## 16.2 Terra Gloria - Novembro 2025
 
 | Quest      | Nível | Extra Info|
 | ----------- | ----------- | ----------- |
 | [Equipamento de Honra](https://browiki.org/wiki/Equipamentos_de_Honra) | Nv. 100 ~ 125 | Adiciona novos Sets completos para todas as classes |
 
-### 17.1 Ilusión - Janeiro 2025
+## 17.1 Ilusión - Janeiro 2025
 
 | Quest      | Nível | Extra Info|
 | ----------- | ----------- | ----------- |
